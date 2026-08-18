@@ -7,10 +7,9 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "ABOUT", href: "#about" },
+  { label: "SKILLS", href: "#skills" },
   { label: "WORK", href: "#work" },
   { label: "JOURNEY", href: "#journey" },
-  { label: "HACKATHONS", href: "#hackathons" },
-  { label: "STACK", href: "#stack" },
   { label: "CONTACT", href: "#contact" },
 ];
 
