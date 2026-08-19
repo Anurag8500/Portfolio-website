@@ -71,7 +71,9 @@ export default function Navbar() {
           {/* Desktop CTA Action Button */}
           <div className="hidden md:block">
             <a
-              href="#resume"
+              href="/Anurag_resume_updated.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center gap-1.5 px-4 py-2 border border-white/10 hover:border-brand-accent/50 bg-[#0d1014]/50 hover:bg-[#11151a] rounded text-xs font-mono tracking-wider text-primary-text transition-all duration-300"
             >
               RESUME
@@ -130,7 +132,9 @@ export default function Navbar() {
               className="mt-auto"
             >
               <a
-                href="#resume"
+                href="/Anurag_resume_updated.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="w-full flex items-center justify-center gap-2 py-4 border border-white/10 hover:border-brand-accent/50 bg-[#0d1014] rounded text-sm font-mono tracking-widest text-primary-text"
               >
