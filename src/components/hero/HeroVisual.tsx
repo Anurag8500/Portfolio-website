@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import HeroStatus from "./HeroStatus";
+
 
 export default function HeroVisual() {
   const [imageError, setImageError] = useState(false);
@@ -79,7 +79,7 @@ export default function HeroVisual() {
               }}
             >
               <Image
-                src="/images/hero-blockchain.png"
+                src="/images/hero-blockchain3.png"
                 alt="Futuristic Blockchain Network Infrastructure Background"
                 fill
                 priority
@@ -281,11 +281,6 @@ export default function HeroVisual() {
           )}
         </motion.div>
       </motion.div>
-
-      {/* Floating System Status Card Overlay (Bottom Right position) */}
-      <div className="absolute bottom-[8%] right-[8%] xl:right-[12%] z-10 md:block hidden pointer-events-auto">
-        <HeroStatus />
-      </div>
     </motion.div>
   );
 }
