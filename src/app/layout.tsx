@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_URL = "https://anurag-devs.vercel.app";
-const OG_IMAGE = `${SITE_URL}/og-image2.png`;
+const OG_IMAGE = `${SITE_URL}/og-preview.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: OG_IMAGE,
-        width: 1536,
-        height: 768,
+        width: 1917,
+        height: 897,
         alt: "Anurag Bardhan — Blockchain Developer & Builder",
       },
     ],
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: OG_IMAGE,
-        width: 1536,
-        height: 768,
+        width: 1917,
+        height: 897,
         alt: "Anurag Bardhan — Blockchain Developer & Builder",
       },
     ],
